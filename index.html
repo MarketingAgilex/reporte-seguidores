@@ -233,6 +233,90 @@ body:not(.locked) #gate{display:none}
 .oload{display:flex;justify-content:flex-end;margin-top:12px}
 .oload .ochip{font-size:12px}
 @media (max-width:900px){.thead{display:none}.trow{grid-template-columns:1fr;gap:6px}.tv{text-align:left}.strip{grid-template-columns:1fr}.om-card{grid-template-columns:1fr}.om-card iframe{border-radius:18px 18px 0 0;height:520px}}
+.sec-h{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.kicker{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b07a00;margin-bottom:2px}
+/* Plan */
+.plan{border-top:4px solid var(--yellow)}
+.goals{display:flex;gap:10px;flex-wrap:wrap}
+.goal{background:var(--navy);color:#fff;border-radius:14px;padding:10px 14px;min-width:170px}
+.goal .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#c4c5e6;font-weight:600}
+.goal .v{font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;line-height:1.2}
+.goal .v small{font-size:12px;color:var(--yellow);font-weight:700;margin-left:4px}
+.goal .n{font-size:11.5px;color:#c4c5e6}
+.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.pcol h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px;display:flex;align-items:center;gap:6px}
+.pcol h3 i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.act{border:1px solid var(--border);border-radius:14px;padding:12px 13px;margin-bottom:10px;background:#fff}
+.act .top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:5px}
+.act b{font-size:13.5px;line-height:1.35;display:block;color:var(--text)}
+.act p{margin:6px 0 0;font-size:12.5px;color:var(--text-2);line-height:1.45}
+.act .meta{margin-top:8px;font-size:12px;font-weight:700;color:var(--navy);background:#fff6db;border-radius:8px;padding:6px 9px}
+.act .lnk{margin-top:6px;font-size:12px}
+.prio{font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px}
+.prio.a{background:var(--navy);color:#fff}.prio.m{background:#ececf6;color:var(--navy)}
+/* Mapa */
+.mapbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.mapwrap{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start}
+.quads{display:grid;gap:10px}
+.qd{border-radius:14px;padding:11px 13px;cursor:pointer;border:2px solid transparent}
+.qd[aria-pressed="true"]{border-color:var(--navy)}
+.qd .h{display:flex;justify-content:space-between;align-items:baseline}
+.qd .h b{font-size:13.5px} .qd .h span{font-family:Montserrat,sans-serif;font-weight:800;font-size:18px}
+.qd p{margin:2px 0 6px;font-size:12px;color:var(--text-2)}
+.qd .lnk{font-size:12px;margin-top:3px;color:var(--text)}
+.q1{background:var(--good-bg)}.q1 .h{color:var(--good)} .q2{background:#e3eefc}.q2 .h{color:#1c5cab} .q3{background:var(--warn-bg)}.q3 .h{color:var(--warn)} .q4{background:var(--bad-bg)}.q4 .h{color:var(--bad)}
+/* Fórmula */
+.ficha{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:center;background:radial-gradient(120% 140% at 85% 0%,#4a4b8c 0%,var(--navy) 45%,var(--navy-dd) 100%);color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:18px}
+.ficha .k{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--yellow);font-weight:700}
+.ficha h3{font-family:Montserrat,sans-serif;font-size:20px;line-height:1.3;margin:6px 0 10px}
+.ficha h3 em{font-style:normal;color:var(--yellow)}
+.ficha .pills{display:flex;gap:6px;flex-wrap:wrap}
+.ficha .pills span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:12px;padding:4px 10px}
+.ficha .res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ficha .res div{background:rgba(255,255,255,.08);border-radius:12px;padding:10px;text-align:center}
+.ficha .res b{display:block;font-family:Montserrat,sans-serif;font-size:20px} .ficha .res span{font-size:11px;color:#c4c5e6}
+.ficha button{margin-top:12px;border:0;background:var(--yellow);color:var(--navy-dd);font:inherit;font-weight:800;font-family:Montserrat,sans-serif;font-size:13px;padding:8px 14px;border-radius:10px;cursor:pointer}
+.factors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 22px}
+.fac h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.lv{display:grid;grid-template-columns:150px 1fr 48px;gap:8px;align-items:center;font-size:12.5px;padding:4px 0}
+.lv .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .lv .nm small{color:var(--muted)}
+.lv.best .nm{font-weight:700;color:var(--navy)}
+.dv{height:10px;background:var(--grid);border-radius:999px;position:relative}
+.dv::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1.5px;background:var(--text);opacity:.35}
+.dv i{position:absolute;top:0;bottom:0;border-radius:999px}
+.lv .pv{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.pv.up{color:var(--good)} .pv.dn{color:var(--bad)} .pv.lo{color:var(--muted);font-weight:500}
+/* Simulador */
+.sim{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;align-items:start}
+.sim-in{display:grid;gap:12px}
+.sim-in label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:5px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1px solid var(--border);background:#fff;color:var(--text-2);font:inherit;font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:10px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.sim-out{background:var(--surface-2);border-radius:16px;padding:18px}
+.sres{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sres>div{background:#fff;border-radius:12px;padding:12px;border:1px solid var(--border)}
+.sres .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+.sres .v{font-family:Montserrat,sans-serif;font-weight:800;font-size:24px;color:var(--navy);line-height:1.2}
+.sres .n{font-size:12px}
+.gauge{margin:16px 0 6px;height:12px;border-radius:999px;background:linear-gradient(90deg,#f6c6c0,#fff1cc 50%,#bfe6cd);position:relative}
+.gauge i{position:absolute;top:-5px;width:4px;height:22px;background:var(--navy);border-radius:2px;transform:translateX(-50%)}
+.gauge-l{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.verdict{margin-top:12px;font-size:13px;line-height:1.5;color:var(--text)}
+.conf{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.sim-sim{margin-top:14px} .sim-sim h4{margin:0 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.sim-sim .lnk{display:block;margin:4px 0;font-size:12.5px}
+.sim-sim .lnk small{color:var(--muted);font-weight:500}
+/* Listas cortas */
+.mini-list .row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--grid);font-size:12.5px}
+.mini-list .row:last-child{border-bottom:0}
+.mini-list .row span{color:var(--muted);font-size:11.5px;display:block}
+.mini-list .row .num{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.mini-list .row .num small{display:block;font-weight:500;color:var(--muted);font-size:10.5px}
+@media (max-width:1000px){.plan-grid{grid-template-columns:repeat(2,1fr)}.factors{grid-template-columns:repeat(2,1fr)}.mapwrap{grid-template-columns:1fr}.quads{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:700px){.plan-grid,.factors,.sim,.ficha{grid-template-columns:1fr}.quads{grid-template-columns:1fr}.sres{grid-template-columns:1fr 1fr}}
+
 footer{color:var(--muted);font-size:12px;text-align:center;padding:4px 16px 28px}
 
 @media (max-width:1080px){.countries{grid-template-columns:repeat(3,1fr)}}
@@ -397,7 +481,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:4px 16px 28px
     <div class="hchips" id="oMonths"></div>
   </div>
   <div class="hero-chart">
-    <div class="t"><span>Alcance por mes según de dónde vino</span><span id="oRange"></span></div>
+    <div class="t"><span>Alcance por mes según de dónde vino · toca un mes para filtrar</span><span id="oRange"></span></div>
     <div class="box"><canvas id="chOHero"></canvas></div>
   </div>
 </div></section>
@@ -406,43 +490,45 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:4px 16px 28px
   <div id="oBody">
   <div class="grid kpis" id="oKpis"></div>
 
-  <div class="card section">
-    <h2>Qué tipo de contenido conecta</h2>
-    <p class="desc">Publicaciones propias sin pauta, agrupadas por tema. La raya marca el promedio de la cuenta.</p>
-    <div class="thead"><span>Tema</span><span>Engagement</span><span>Guardados y compartidos por 1.000</span><span style="text-align:right">Alcance prom.</span><span>Mejor publicación</span></div>
-    <div id="oThemes"></div>
-  </div>
-
-  <div class="grid two-even section">
-    <div class="card"><h2>Para replicar</h2><p class="desc">Las que mejor combinan engagement, guardados, compartidos y seguidores nuevos</p><div class="rlist rgood" id="oBest"></div></div>
-    <div class="card"><h2>Lo que no conviene repetir</h2><p class="desc">Las de menor respuesta del periodo, sin contar las que tuvieron pauta</p><div class="rlist rbad" id="oWorst"></div></div>
-  </div>
-
-  <div class="card section" id="oCollabCard">
-    <h2>Colaboraciones con creadores</h2>
-    <p class="desc">Publicaciones de creadores que etiquetaron a Ágilex, comparadas con un reel propio típico</p>
-    <div class="strip y" id="oCollabStrip"></div>
-    <div class="scroll"><table class="camp" id="oCollab"></table></div>
-  </div>
-
-  <div class="card section" id="oPaidCard">
-    <h2>Pauta frente a orgánico</h2>
-    <p class="desc">Publicaciones propias con un alcance muy superior al normal y un engagement muy bajo: casi seguro tuvieron pauta. Se separan para no inflar los resultados orgánicos.</p>
-    <div class="strip" id="oPaidStrip"></div>
-    <div class="scroll"><table class="camp" id="oPaid"></table></div>
-  </div>
-
-  <div class="grid two-even section">
-    <div class="card"><h2>Duración ideal de los reels</h2><p class="desc">Engagement promedio según la duración · reels propios sin pauta</p><div class="chart-box" style="height:270px"><canvas id="chODur"></canvas></div></div>
-    <div class="card"><h2>Mejor día y franja para publicar</h2><p class="desc">Engagement promedio por día y hora de publicación · número de publicaciones debajo</p><div id="oHeat"></div></div>
+  <div class="card section plan">
+    <div class="sec-h"><div><div class="kicker">Para gerencia</div><h2 id="oPlanT">Plan de acción</h2>
+    <p class="desc" id="oPlanD">Qué hacer el próximo mes según lo que ya funcionó</p></div>
+    <div class="goals" id="oGoals"></div></div>
+    <div class="plan-grid" id="oPlan"></div>
   </div>
 
   <div class="card section">
-    <h2>Lectura del periodo</h2>
-    <p class="desc">Hallazgos automáticos con las publicaciones del periodo seleccionado</p>
-    <div class="findings" id="oFind"></div>
-    <div class="enote"><b>Cómo se calcula:</b> engagement = (me gusta + comentarios + compartidos + guardados) ÷ alcance. "Guardados y compartidos por 1.000" muestra qué tan útil o recomendable es el contenido: es la señal que más usa Instagram para mostrarlo a personas nuevas. El alcance del encabezado es la suma del alcance de cada publicación. <b>Hooks:</b> la exportación de Meta no trae retención ni tiempo de reproducción, así que el enganche de los primeros segundos se revisa reel por reel en la app de Instagram (Estadísticas del reel → tasa de omisión).</div>
+    <div class="sec-h"><div><div class="kicker">Para el equipo de contenido</div><h2>Mapa de publicaciones</h2>
+    <p class="desc">Cada punto es una publicación: más a la derecha llegó a más personas, más arriba conectó más. Toca un punto para verla.</p></div></div>
+    <div class="mapbar"><div class="ochips" id="oMapTheme"></div><div class="ochips" id="oMapShow"></div></div>
+    <div class="mapwrap">
+      <div class="chart-box" style="height:440px"><canvas id="chOMap"></canvas></div>
+      <div class="quads" id="oQuads"></div>
+    </div>
   </div>
+
+  <div class="card section">
+    <div class="sec-h"><div><div class="kicker">Para el equipo de contenido</div><h2>Fórmula ganadora</h2>
+    <p class="desc">Cuánto sube o baja el engagement cada decisión frente al promedio de la cuenta · con todo el historial cargado</p></div></div>
+    <div class="ficha" id="oFicha"></div>
+    <div class="factors" id="oFactors"></div>
+  </div>
+
+  <div class="card section" id="oSimCard">
+    <div class="sec-h"><div><div class="kicker">Para el equipo de contenido</div><h2>Simulador de publicación</h2>
+    <p class="desc">Arma la próxima publicación y mira el resultado esperado según el historial de la cuenta</p></div></div>
+    <div class="sim">
+      <div class="sim-in" id="oSimIn"></div>
+      <div class="sim-out" id="oSimOut"></div>
+    </div>
+  </div>
+
+  <div class="grid two-even section">
+    <div class="card" id="oCollabCard"><h2>Colaboraciones con creadores</h2><p class="desc">Comparadas con un reel propio típico</p><div class="strip y" id="oCollabStrip"></div><div class="mini-list" id="oCollab"></div></div>
+    <div class="card" id="oPaidCard"><h2>Pauta frente a orgánico</h2><p class="desc">Publicaciones con alcance muy superior al normal y engagement muy bajo: casi seguro tuvieron pauta. Se separan del orgánico.</p><div class="strip" id="oPaidStrip"></div><div class="mini-list" id="oPaid"></div></div>
+  </div>
+
+  <div class="enote"><b>Cómo se calcula:</b> engagement = (me gusta + comentarios + compartidos + guardados) ÷ alcance. "Guardados y compartidos por 1.000" mide qué tan útil o recomendable es una pieza, la señal que más usa Instagram para mostrarla a personas nuevas. La fórmula y el simulador comparan cada decisión con el promedio y moderan los resultados que salen de pocas publicaciones, así que se vuelven más precisos con cada exportación. <b>Hooks:</b> la exportación de Meta no trae retención; el enganche de los primeros segundos se revisa en la app de Instagram (Estadísticas del reel → tasa de omisión).</div>
   <div class="oload"><button class="ochip" data-oload>Ver otra exportación sin subirla</button></div>
   </div>
 </main>
@@ -803,7 +889,6 @@ function renderEmail(){
 }
 
 
-/* ================= CONTENIDO ORGÁNICO (INSTAGRAM) ================= */
 /* ================= CONTENIDO ORGÁNICO (exportación de Meta Business Suite) ================= */
 const O_FILE="contenido.csv";
 let OPOSTS=null,OSRC="",OMES="all";
@@ -893,140 +978,218 @@ function oOpen(id){const p=(OPOSTS||[]).find(x=>x.id===id);if(!p)return;
   document.getElementById("oModal").hidden=false;}
 function oClose(){const m=document.getElementById("oModal");if(!m||m.hidden)return;m.hidden=true;document.getElementById("oFrame").src="about:blank";}
 
+let OTHEME="all",OSHOWC=true,OSHOWP=false,OQ=0,SIM=null;
+const FRANJAS=[["Mañana",0,12],["Mediodía",12,15],["Tarde",15,18],["Noche",18,24]];
+const DURB=[["Menos de 20 s",0,20],["20 a 35 s",20,35],["35 a 50 s",35,50],["50 a 65 s",50,65],["Más de 65 s",65,1e9]];
+const frOf=h=>FRANJAS.find(([,a,b])=>h>=a&&h<b)[0];
+const durOf=d=>DURB.find(([,a,b])=>d>=a&&d<b)[0];
+const DORD=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
+const FACT=[
+  ["tema","Tema",p=>p.theme,null],
+  ["fmt","Formato",p=>p.type,["Reel","Carrusel","Imagen","Video"]],
+  ["dur","Duración del reel",p=>p.type==="Reel"&&p.dur?durOf(p.dur):null,DURB.map(d=>d[0])],
+  ["dia","Día",p=>DIAS[p.t.getDay()],DORD],
+  ["fr","Franja horaria",p=>frOf(p.t.getHours()),FRANJAS.map(f=>f[0])]];
+const QM={1:["Replicar","Llegó lejos y conectó","#138a46"],2:["Potenciar","Conectó, pero llegó a pocos: impúlsala con pauta o creadores","#2a78d6"],
+  3:["Ajustar el mensaje","Llegó a muchos, pero casi nadie respondió","#d99a00"],4:["Dejar de hacer","Poco alcance y poca respuesta","#c0392b"]};
+const shrink=(r,n)=>r==null||!isFinite(r)?1:1+(r-1)*n/(n+4);
+const lc=s=>/^.[A-ZÁÉÍÓÚ]/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);
+const sc=(t,n)=>{let l=firstLine(t).split(/(?<=[.!?])\s/)[0];if(l.length<=n)return l;l=l.slice(0,n);return l.slice(0,l.lastIndexOf(" ")>n*.6?l.lastIndexOf(" "):n).replace(/[,.;:]$/,"")+"…";};
+function oModel(O){
+  const base={er:mean(O.map(p=>p.er)),val:mean(O.map(p=>p.val)),reach:median(O.map(p=>p.reach))};const F={};
+  FACT.forEach(([k,label,get,order])=>{const lv=[...new Set(O.map(get).filter(x=>x!=null))];
+    F[k]={label,get,levels:(order?order.filter(x=>lv.includes(x)):lv).map(name=>{const s=O.filter(p=>get(p)===name),n=s.length;
+      return{name,n,s,er:mean(s.map(p=>p.er)),iEr:shrink(mean(s.map(p=>p.er))/base.er,n),iVal:shrink(mean(s.map(p=>p.val))/base.val,n),iReach:shrink(median(s.map(p=>p.reach))/base.reach,n)};})};
+    const c=F[k].levels.filter(l=>l.n>=3);F[k].best=(c.length?c:F[k].levels).slice().sort((a,b)=>b.iEr-a.iEr)[0];
+    F[k].worst=c.length>1?c.slice().sort((a,b)=>a.iEr-b.iEr)[0]:null;});
+  return{base,F,O};
+}
+function oPredict(M,sel){let er=M.base.er,val=M.base.val,reach=M.base.reach,minN=1e9;
+  FACT.forEach(([k])=>{if(k==="dur"&&sel.fmt!=="Reel")return;const l=M.F[k].levels.find(x=>x.name===sel[k]);if(!l)return;
+    er*=Math.pow(l.iEr,.75);val*=Math.pow(l.iVal,.75);reach*=Math.pow(l.iReach,.75);minN=Math.min(minN,l.n);});
+  return{er,val,reach,minN,conf:minN>=5?"Alta":minN>=2?"Media":"Baja"};}
+const bestSel=M=>Object.fromEntries(FACT.map(([k])=>[k,M.F[k].best?.name]));
+const selText=s=>`${s.fmt}${s.fmt==="Reel"&&s.dur?` de ${lc(s.dur)}`:""} sobre <em>${lc(s.tema)}</em>, el ${lc(s.dia)} en la ${lc(s.fr)}`;
+
 function renderOrganic(){
   const has=OPOSTS&&OPOSTS.length;
   document.getElementById("oEmpty").hidden=!!has;document.getElementById("oBody").hidden=!has;
   if(!has){document.getElementById("statusText").textContent="Instagram · sin exportación cargada";return;}
   const all=OPOSTS;const tmin=new Date(Math.min(...all.map(p=>p.t))),tmax=new Date(Math.max(...all.map(p=>p.t)));
   document.getElementById("statusText").textContent=`Instagram · ${OSRC==="archivo"?"vista previa de archivo":"exportación"} ${fdate(tmin)} – ${fdate(tmax)} ${tmax.getFullYear()}`;
-  const months=[...new Set(all.map(p=>p.mk))].sort();
-  if(OMES!=="all"&&!months.includes(OMES))OMES="all";
-  const mlab=k=>cap(MES_C[+k.slice(5)-1]);
+  const months=[...new Set(all.map(p=>p.mk))].sort();if(OMES!=="all"&&!months.includes(OMES))OMES="all";
   document.getElementById("oMonths").innerHTML=[["all","Todo el periodo"],...months.map(k=>[k,cap(MES_LG[+k.slice(5)-1])])]
     .map(([k,l])=>`<button class="ochip" data-m="${k}" aria-pressed="${OMES===k}">${l}</button>`).join("");
   document.querySelectorAll("#oMonths .ochip").forEach(b=>b.onclick=()=>{OMES=b.dataset.m;renderOrganic();});
-
-  const P=all.filter(p=>OMES==="all"||p.mk===OMES);
-  const O=P.filter(p=>p.own&&!p.paid),C=P.filter(p=>!p.own),PD=P.filter(p=>p.own&&p.paid);
-  const prevK=OMES!=="all"?months[months.indexOf(OMES)-1]:null;const PO=prevK?all.filter(p=>p.mk===prevK&&p.own&&!p.paid):null;
   const R=s=>sum(s.map(p=>p.reach));const ER=s=>R(s)?sum(s.map(p=>p.inter))/R(s):null;const VAL=s=>R(s)?sum(s.map(p=>p.shares+p.saves))/R(s)*1000:null;
+  const P=all.filter(p=>OMES==="all"||p.mk===OMES);
+  const O=P.filter(p=>p.own&&!p.paid),C=P.filter(p=>!p.own),PD=P.filter(p=>p.own&&p.paid),own=P.filter(p=>p.own);
+  const OA=all.filter(p=>p.own&&!p.paid),CA=all.filter(p=>!p.own),PA=all.filter(p=>p.own&&p.paid);
+  const prevK=OMES!=="all"?months[months.indexOf(OMES)-1]:null;const PO=prevK?all.filter(p=>p.mk===prevK&&p.own&&!p.paid):null;
   const pTxt=OMES==="all"?`del ${fdate(tmin)} al ${fdate(tmax)}`:`en ${MES_LG[+OMES.slice(5)-1]}`;
 
-  // Encabezado
+  /* ---- Encabezado ---- */
   const tot=R(P),seg=[["Orgánico propio",R(O),"#ffffff"],["Creadores",R(C),"#fcb614"],["Con pauta",R(PD),"#8e90c4"]];
   document.getElementById("oH1").textContent=`Alcance acumulado de las publicaciones ${pTxt}`;
   document.getElementById("oTotal").innerHTML=`${short(tot)}<small>personas alcanzadas</small>`;
   document.getElementById("oBar").innerHTML=seg.map(([l,v,c])=>v?`<span style="width:${v/tot*100}%;background:${c}" title="${l}: ${fmt(v)}"></span>`:"").join("");
   document.getElementById("oLegend").innerHTML=seg.map(([l,v,c])=>`<span><i style="background:${c}"></i>${l} <b>${tot?Math.round(v/tot*100):0}%</b></span>`).join("");
-  const own=P.filter(p=>p.own);
   document.getElementById("oFrom").innerHTML=`<b>${own.length}</b> publicaciones propias${C.length?` y <b>${C.length}</b> de creadores`:""}. Seguidores ganados con las publicaciones: <b>${fmt(sum(own.map(p=>p.follows)))}</b>.`;
   document.getElementById("oRange").textContent=`${fdate(tmin)} – ${fdate(tmax)}`;
-  const mrow=k=>{const s=all.filter(p=>p.mk===k);return[R(s.filter(p=>p.own&&!p.paid)),R(s.filter(p=>!p.own)),R(s.filter(p=>p.own&&p.paid))];};
-  const MR=months.map(mrow);const dim=(c,k)=>OMES==="all"||OMES===k?c:c+"55";
-  draw("chOHero",{type:"bar",data:{labels:months.map(mlab),datasets:[
+  const MR=months.map(k=>{const s=all.filter(p=>p.mk===k);return[R(s.filter(p=>p.own&&!p.paid)),R(s.filter(p=>!p.own)),R(s.filter(p=>p.own&&p.paid))];});
+  const dim=(c,k)=>OMES==="all"||OMES===k?c:c+"55";
+  draw("chOHero",{type:"bar",data:{labels:months.map(k=>cap(MES_C[+k.slice(5)-1])),datasets:[
       {label:"Orgánico propio",data:MR.map(r=>r[0]),backgroundColor:months.map(k=>dim("#ffffff",k)),stack:"r",maxBarThickness:46},
       {label:"Creadores",data:MR.map(r=>r[1]),backgroundColor:months.map(k=>dim("#fcb614",k)),stack:"r",maxBarThickness:46},
       {label:"Con pauta",data:MR.map(r=>r[2]),backgroundColor:months.map(k=>dim("#8e90c4",k)),stack:"r",maxBarThickness:46}]},
     options:{responsive:true,maintainAspectRatio:false,onClick:(e,el)=>{if(el.length){const k=months[el[0].index];OMES=OMES===k?"all":k;renderOrganic();}},
+      onHover:(e,el)=>{e.native.target.style.cursor=el.length?"pointer":"default";},
       plugins:{legend:{position:"bottom",labels:{color:"#d6d7f0",boxWidth:10,boxHeight:10,font:{size:11}}},
       tooltip:{...TT,mode:"index",callbacks:{label:c=>` ${c.dataset.label}: ${fmt(c.raw)}`,footer:c=>`Total: ${fmt(sum(MR[c[0].dataIndex]))}`}}},
       scales:{x:{stacked:true,grid:{display:false},border:{display:false},ticks:{color:"#c4c5e6",font:{size:11}}},
         y:{stacked:true,grid:{color:"rgba(255,255,255,.08)"},border:{display:false},ticks:{color:"#c4c5e6",font:{size:11},maxTicksLimit:4,callback:v=>short(v)}}}}});
 
-  // KPIs
-  const dl=(a,b,isPct,unit)=>{if(a==null||b==null)return"";const d=a-b;const t=isPct?(d>=0?"+":"")+d1(d*100)+" pts":(d>=0?"+":"")+d1(d)+(unit||"");
+  /* ---- KPIs ---- */
+  const dl=(a,b,isPct)=>{if(a==null||b==null)return"";const d=a-b;const t=isPct?(d>=0?"+":"")+d1(d*100)+" pts":(d>=0?"+":"")+d1(d);
     return`<div><span class="chip ${Math.abs(d)<(isPct?0.001:0.1)?"flat":d>0?"up":"down"}">${t} vs ${MES_C[+prevK.slice(5)-1]}</span></div>`;};
-  const weeks=Math.max(1,((OMES==="all"?tmax-tmin:Math.min(tmax,new Date(+OMES.slice(0,4),+OMES.slice(5),0))-Math.max(tmin,new Date(+OMES.slice(0,4),+OMES.slice(5)-1,1)))/6048e5));
-  const fol=sum(own.map(p=>p.follows));
+  const span=OMES==="all"?tmax-tmin:Math.min(tmax,new Date(+OMES.slice(0,4),+OMES.slice(5),0))-Math.max(tmin,new Date(+OMES.slice(0,4),+OMES.slice(5)-1,1));
+  const weeks=Math.max(1,span/6048e5),fol=sum(own.map(p=>p.follows));
   document.getElementById("oKpis").innerHTML=
     kpi("up","Engagement orgánico",pc1(ER(O)),"Publicaciones propias sin pauta"+(PO?dl(ER(O),ER(PO),true):""),true)+
     kpi("target","Guardados y compartidos",d1(VAL(O)),"Por cada 1.000 personas alcanzadas"+(PO?dl(VAL(O),VAL(PO),false):""))+
     kpi("users","Seguidores ganados",fmt(fol),`${d1(R(own)?fol/R(own)*1000:null)} por cada 1.000 alcanzados`)+
     kpi("pace","Publicaciones propias",fmt(own.length),`≈ ${d1(own.length/weeks)} por semana · ${own.filter(p=>p.type==="Reel").length} reels`);
 
-  // Temas
-  const erAvg=ER(O),valAvg=VAL(O);
-  const th=[...new Set(O.map(p=>p.theme))].map(n=>{const s=O.filter(p=>p.theme===n);
-    const best=[...s].sort((a,b)=>(b.er+b.val/200)-(a.er+a.val/200))[0];return{n,s,er:ER(s),val:VAL(s),reach:R(s)/s.length,best};}).sort((a,b)=>b.er-a.er);
-  const mxE=Math.max(...th.map(t=>t.er),erAvg||0)*1.1,mxV=Math.max(...th.map(t=>t.val),valAvg||0)*1.1;
-  const bar=(v,mx,avg,col,txt)=>`<div class="tb"><div class="tr"><div class="fl" style="width:${v/mx*100}%;background:${col}"></div><i class="avg" style="left:${avg/mx*100}%"></i></div><span class="v">${txt}</span></div>`;
-  document.getElementById("oThemes").innerHTML=th.map(t=>`<div class="trow"><div class="tn"><b><i style="display:inline-block;width:9px;height:9px;border-radius:3px;background:${THEME_COL[t.n]};margin-right:7px"></i>${t.n}</b><span>${t.s.length} publicación${t.s.length>1?"es":""}</span></div>
-    ${bar(t.er,mxE,erAvg,t.er>=erAvg?"#393a70":"#b9bad6",pc1(t.er))}${bar(t.val,mxV,valAvg,t.val>=valAvg?"#fcb614":"#f3dca3",d1(t.val))}
-    <div class="tv">${fmt(t.reach)}</div><div><button class="lnk" data-open="${t.best.id}">${esc(firstLine(t.best.cap))}</button></div></div>`).join("")
-    +`<div class="tkey"><span><i></i>Promedio: ${pc1(erAvg)} de engagement · ${d1(valAvg)} guardados y compartidos por 1.000</span></div>`;
+  /* ---- Modelo con todo el historial ---- */
+  const M=oModel(OA);
+  const mrA=median(OA.map(p=>p.reach)),meA=median(OA.map(p=>p.er));
+  const qA=p=>p.reach>=mrA?(p.er>=meA?1:3):(p.er>=meA?2:4);
+  OA.forEach(p=>{p.qa=qA(p);});
+  const ppm=Math.max(4,Math.round(OA.length/Math.max(1,(tmax-tmin)/(30.4*864e5))));
+  const typR=median(OA.filter(p=>p.type==="Reel").map(p=>p.reach));
 
-  // Ranking
-  const q=k=>[pctl(O.map(p=>p[k]),.25),pctl(O.map(p=>p[k]),.75)];
-  const Q={er:q("er"),val:q("val"),fk:q("fk"),reach:q("reach")};
-  const rank=(arr,k,v)=>arr.filter(x=>x<=v).length/arr.length;
-  const A={er:O.map(p=>p.er),val:O.map(p=>p.val),fk:O.map(p=>p.fk),reach:O.map(p=>p.reach)};
-  O.forEach(p=>{p.score=.4*rank(A.er,"er",p.er)+.3*rank(A.val,"val",p.val)+.15*rank(A.fk,"fk",p.fk)+.15*rank(A.reach,"reach",p.reach);});
-  const tagsG=p=>[p.er>=Q.er[1]&&["g","Alto engagement"],p.val>=Q.val[1]&&["g","Se guarda y comparte"],p.follows>0&&p.fk>=Q.fk[1]&&["g","Trae seguidores"],p.reach>=Q.reach[1]&&["n","Buen alcance"]].filter(Boolean);
-  const tagsB=p=>[p.er<=Q.er[0]&&["b","Bajo engagement"],p.val<=Q.val[0]&&["b","Casi no se guarda"],p.reach<=Q.reach[0]&&["b","Poco alcance"]].filter(Boolean);
-  const item=(p,i,tags,good)=>`<button class="ritem" data-open="${p.id}"><span class="rn">${i+1}</span><div class="rt"><b>${esc(firstLine(p.cap))}</b>
-    <span>${fdate(p.t)} · ${p.type}${p.dur?" "+p.dur+" s":""} · ${p.theme}</span><div class="rc">${tags(p).map(([c,t])=>`<span class="tag ${c}">${t}</span>`).join("")}</div></div>
-    <div class="rm"><b>${pc1(p.er)}</b><span>engagement</span></div></button>`;
-  const sorted=[...O].sort((a,b)=>b.score-a.score);const n=Math.min(5,Math.floor(sorted.length/2));
-  document.getElementById("oBest").innerHTML=sorted.slice(0,n).map((p,i)=>item(p,i,tagsG,true)).join("")||'<p class="desc">Pocas publicaciones en este periodo.</p>';
-  document.getElementById("oWorst").innerHTML=sorted.slice(-n).reverse().map((p,i)=>item(p,i,tagsB,false)).join("")||'<p class="desc">Pocas publicaciones en este periodo.</p>';
+  /* ---- Plan de acción ---- */
+  const nx=new Date(tmax.getFullYear(),tmax.getMonth()+1,1);
+  document.getElementById("oPlanT").textContent=`Plan de acción para ${MES_LG[nx.getMonth()]} ${nx.getFullYear()}`;
+  document.getElementById("oPlanD").textContent=`Basado en ${OA.length} publicaciones propias sin pauta, ${CA.length} de creadores y ${PA.length} con pauta (${fdate(tmin)} – ${fdate(tmax)}). Ritmo actual: unas ${ppm} publicaciones al mes.`;
+  const erNow=ER(OA),valNow=VAL(OA);const folM=sum(all.filter(p=>p.own).map(p=>p.follows))/Math.max(1,months.length);
+  document.getElementById("oGoals").innerHTML=
+    `<div class="goal"><div class="l">Meta engagement orgánico</div><div class="v">${pc1(erNow+0.005)}<small>+0,5 pts</small></div><div class="n">Hoy: ${pc1(erNow)}</div></div>`+
+    `<div class="goal"><div class="l">Meta guardados y compartidos</div><div class="v">${d1(valNow*1.15)}<small>+15%</small></div><div class="n">Por 1.000 alcanzados · hoy: ${d1(valNow)}</div></div>`+
+    `<div class="goal"><div class="l">Meta seguidores del mes</div><div class="v">${fmt(Math.ceil(folM*1.2/5)*5)}<small>+20%</small></div><div class="n">Promedio actual: ${fmt(folM)} al mes</div></div>`;
+  const A=[];const add=(col,prio,title,why,meta,open)=>A.push({col,prio,title,why,meta,open});
+  const tb=M.F.tema.best,tw=M.F.tema.worst;
+  const bestPost=(s,f)=>[...s].sort(f||((a,b)=>b.er-a.er))[0];
+  if(tb&&tb.iEr>1.03)add(0,"a",`Más contenido de ${lc(tb.name)}`,`Es el tema que más conecta: ${pc1(tb.er)} de engagement, ${Math.round((tb.iEr-1)*100)}% sobre el promedio (${tb.n} publicaciones).`,`Al menos ${Math.ceil(ppm*.35)} de las ~${ppm} publicaciones del mes`,bestPost(tb.s).id);
+  const q1=OA.filter(p=>p.qa===1).sort((a,b)=>(b.er*b.reach)-(a.er*a.reach));
+  if(q1[0])add(0,"a",`Hacer una nueva versión de "${sc(q1[0].cap,60)}"`,`Llegó a ${fmt(q1[0].reach)} personas con ${pc1(q1[0].er)} de engagement. Mismo enfoque, nueva historia o nuevo cliente.`,`1 pieza con ese mismo formato este mes`,q1[0].id);
+  const clientes=M.F.tema.levels.find(l=>l.name==="Clientes e historias");
+  if(clientes&&clientes!==tb&&clientes.iEr>1)add(0,"m","Más historias de clientes reales",`Los casos de clientes tienen ${pc1(clientes.er)} de engagement y generan confianza para vender.`,`2 historias de clientes en el mes`,bestPost(clientes.s).id);
+  const fb=M.F.fr.best,fmost=M.F.fr.levels.slice().sort((a,b)=>b.n-a.n)[0];
+  if(fb&&fmost&&fb!==fmost&&fb.iEr>fmost.iEr*1.05)add(1,"m",`Publicar más en la ${lc(fb.name)}`,`Casi todo sale en la ${lc(fmost.name)} (${fmost.n} publicaciones, ${pc1(fmost.er)}), pero lo de la ${lc(fb.name)} rinde ${pc1(fb.er)}.`,`${Math.ceil(ppm*.3)} publicaciones en esa franja para confirmarlo`,bestPost(fb.s).id);
+  const db=M.F.dur.best;if(db)add(1,"m",`Reels de ${lc(db.name)}`,`Es la duración con mejor engagement (${pc1(db.er)} en ${db.n} reels).`,`La mitad de los reels del mes en ese rango`,bestPost(db.s).id);
+  const car=M.F.fmt.levels.find(l=>l.name==="Carrusel");
+  if(car&&car.n>=3&&car.iVal>1.1)add(1,"m","Carruseles para contenido útil",`Los carruseles se guardan y comparten ${Math.round((car.iVal-1)*100)}% más que el promedio: sirven para tips, guías y datos.`,`2 carruseles de tips o guías en el mes`,bestPost(car.s,(a,b)=>b.val-a.val).id);
+  const dyb=M.F.dia.best;if(dyb&&dyb.iEr>1.05)add(1,"m",`Usar los ${lc(dyb.name)} para las piezas clave`,`Es el día con mejor respuesta (${pc1(dyb.er)} en ${dyb.n} publicaciones).`,`Programar ahí las publicaciones más importantes`,bestPost(dyb.s).id);
+  if(tw&&tw.iEr<0.95)add(2,"a",`Replantear ${lc(tw.name)}`,`Tiene el engagement más bajo: ${pc1(tw.er)} en ${tw.n} publicaciones (${Math.round((1-tw.iEr)*100)}% bajo el promedio).`,`Contarlo con personas reales (clientes, equipo) en vez de pieza informativa`,bestPost(tw.s,(a,b)=>a.er-b.er).id);
+  const q4=OA.filter(p=>p.qa===4).sort((a,b)=>a.er-b.er);
+  if(q4.length)add(2,"m",`Evitar piezas como "${sc(q4[0].cap,55)}"`,`${q4.length} publicaciones quedaron con poco alcance y poca respuesta. La más baja: ${pc1(q4[0].er)}.`,`Revisar estas piezas antes de repetir el formato`,q4[0].id);
+  const dw=M.F.dur.worst;if(dw&&dw!==db&&dw.iEr<0.92)add(2,"m",`Evitar reels de ${lc(dw.name)}`,`Rinden ${pc1(dw.er)}, por debajo del promedio.`,`Recortar a ${lc(db?db.name:"menos tiempo")}`,bestPost(dw.s,(a,b)=>a.er-b.er).id);
+  const q2=OA.filter(p=>p.qa===2).sort((a,b)=>b.er-a.er);
+  if(PA.length&&q2.length)add(3,"a","Pautar lo que ya conectó",`La pauta se usó en piezas con ${pc1(ER(PA))} de engagement. Las del grupo "Potenciar" tienen ${pc1(ER(q2))} y llegaron a pocos.`,`Pautar 2 publicaciones del grupo Potenciar, por ejemplo "${sc(q2[0].cap,50)}"`,q2[0].id);
+  else if(q2.length)add(3,"a","Impulsar las publicaciones que conectaron",`${q2.length} publicaciones tuvieron buen engagement pero poco alcance.`,`Pautar 2 de ellas`,q2[0].id);
+  const ct=[...CA].sort((a,b)=>b.reach-a.reach)[0];
+  if(ct)add(3,"a",`Repetir colaboración con @${ct.user}`,`Su publicación llegó a ${fmt(ct.reach)} personas, lo que logran ${fmt(ct.reach/typR)} reels propios típicos.`,`1 colaboración con creador al mes`,ct.id);
+  if(CA.length>1){const ce=[...CA].sort((a,b)=>b.er-a.er)[0];if(ce!==ct)add(3,"m",`Explorar más con @${ce.user}`,`Tuvo el mejor engagement entre creadores: ${pc1(ce.er)}.`,`Proponer una pieza en conjunto`,ce.id);}
+  const COLS=[["Hacer más","var(--good)"],["Probar","#2a78d6"],["Cambiar o dejar","var(--bad)"],["Pauta y creadores","#c98a00"]];
+  document.getElementById("oPlan").innerHTML=COLS.map(([t,c],i)=>`<div class="pcol"><h3 style="color:${c}"><i style="background:${c}"></i>${t}</h3>${
+    A.filter(a=>a.col===i).sort((a,b)=>a.prio<b.prio?-1:1).map(a=>`<div class="act"><div class="top"><span class="prio ${a.prio}">${a.prio==="a"?"Prioridad alta":"Prioridad media"}</span></div>
+      <b>${esc(a.title)}</b><p>${a.why}</p><div class="meta">Meta: ${esc(a.meta)}</div>${a.open?`<button class="lnk" data-open="${a.open}">Ver publicación de referencia →</button>`:""}</div>`).join("")||'<div class="f-empty">Sin acciones por ahora.</div>'}</div>`).join("");
 
-  // Colaboraciones
-  const ownReels=all.filter(p=>p.own&&!p.paid&&p.type==="Reel");const typR=median(ownReels.map(p=>p.reach));
+  /* ---- Mapa ---- */
+  const mr=median(O.map(p=>p.reach)),me=median(O.map(p=>p.er));
+  const qOf=p=>p.reach>=mr?(p.er>=me?1:3):(p.er>=me?2:4);O.forEach(p=>{p.q=qOf(p);});
+  const themes=[...new Set(O.map(p=>p.theme))];if(OTHEME!=="all"&&!themes.includes(OTHEME))OTHEME="all";
+  document.getElementById("oMapTheme").innerHTML=[["all","Todos los temas"],...themes.map(t=>[t,t])].map(([k,l])=>`<button class="ochip" data-t="${esc(k)}" aria-pressed="${OTHEME===k}">${l}</button>`).join("");
+  document.getElementById("oMapShow").innerHTML=`<button class="ochip" data-s="c" aria-pressed="${OSHOWC}">▲ Creadores</button><button class="ochip" data-s="p" aria-pressed="${OSHOWP}">◆ Con pauta</button>`;
+  document.querySelectorAll("#oMapTheme .ochip").forEach(b=>b.onclick=()=>{OTHEME=b.dataset.t;renderOrganic();});
+  document.querySelectorAll("#oMapShow .ochip").forEach(b=>b.onclick=()=>{if(b.dataset.s==="c")OSHOWC=!OSHOWC;else OSHOWP=!OSHOWP;renderOrganic();});
+  const MO=O.filter(p=>OTHEME==="all"||p.theme===OTHEME);
+  const rad=p=>4+Math.min(10,Math.sqrt(p.shares+p.saves)*1.4);
+  const pt=p=>({x:p.reach,y:+(p.er*100).toFixed(2),p});
+  const ds=[{label:"Propias",data:MO.map(pt),pointRadius:MO.map(rad),pointHoverRadius:MO.map(p=>rad(p)+2),
+    backgroundColor:MO.map(p=>QM[p.q][2]+(OQ&&OQ!==p.q?"30":"c0")),borderColor:"#fff",borderWidth:1.2}];
+  if(OSHOWC)ds.push({label:"Creadores",data:C.map(pt),pointStyle:"triangle",pointRadius:C.map(p=>rad(p)+2),backgroundColor:"#fcb614"+(OQ?"40":"e0"),borderColor:"#b07a00",borderWidth:1});
+  if(OSHOWP)ds.push({label:"Con pauta",data:PD.map(pt),pointStyle:"rectRot",pointRadius:PD.map(p=>rad(p)+1),backgroundColor:"#8e90c4"+(OQ?"40":"d0"),borderColor:"#5d5f9c",borderWidth:1});
+  const quadPlug={id:"quad",beforeDatasetsDraw(c){const {ctx,chartArea:a,scales:{x,y}}=c;const X=x.getPixelForValue(mr),Y=y.getPixelForValue(me*100);ctx.save();
+    [[X,a.top,a.right,Y,1],[a.left,a.top,X,Y,2],[X,Y,a.right,a.bottom,3],[a.left,Y,X,a.bottom,4]].forEach(([x1,y1,x2,y2,q])=>{ctx.fillStyle=QM[q][2]+(OQ===q?"1c":"0b");ctx.fillRect(x1,y1,x2-x1,y2-y1);
+      ctx.fillStyle=QM[q][2];ctx.font="700 11.5px Inter,sans-serif";ctx.textAlign=q%2?"right":"left";ctx.fillText(QM[q][0].toUpperCase(),q%2?x2-8:x1+8,q<3?y1+16:y2-8);});
+    ctx.strokeStyle="#9a9cb8";ctx.setLineDash([4,4]);ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(X,a.top);ctx.lineTo(X,a.bottom);ctx.moveTo(a.left,Y);ctx.lineTo(a.right,Y);ctx.stroke();ctx.restore();}};
+  draw("chOMap",{type:"scatter",data:{datasets:ds},plugins:[quadPlug],
+    options:{responsive:true,maintainAspectRatio:false,onClick:(e,el)=>{if(el.length){const d=c=>charts.chOMap.data.datasets[el[0].datasetIndex].data[el[0].index].p;oOpen(d().id);}},
+      onHover:(e,el)=>{e.native.target.style.cursor=el.length?"pointer":"default";},
+      plugins:{legend:{display:false},tooltip:{...TT,displayColors:false,callbacks:{title:c=>firstLine(c[0].raw.p.cap).slice(0,60),
+        label:c=>{const p=c.raw.p;return[`${p.own?(p.paid?"Con pauta · ":"")+p.theme:"@"+p.user} · ${p.type}`,`Alcance: ${fmt(p.reach)}`,`Engagement: ${pc1(p.er)}`,`Guardados + compartidos: ${fmt(p.saves+p.shares)}`,"Toca para ver la publicación"];}}}},
+      scales:{x:{type:"logarithmic",title:{display:true,text:"Alcance (personas) →",color:"#868aa3",font:{size:11.5,weight:"600"}},grid:{color:"#f0f1f6"},border:{display:false},
+          ticks:{callback:v=>[300,500,1000,2000,5000,10000,20000,50000,100000].includes(v)?short(v):"",autoSkip:false,maxRotation:0}},
+        y:{min:0,title:{display:true,text:"Engagement →",color:"#868aa3",font:{size:11.5,weight:"600"}},grid:{color:"#f0f1f6"},border:{display:false},ticks:{callback:v=>v+"%"}}}}});
+  const qs=[1,2,3,4].map(q=>{const s=MO.filter(p=>p.q===q).sort((a,b)=>q===4?a.er-b.er:q===3?b.reach-a.reach:b.er-a.er);return{q,s};});
+  document.getElementById("oQuads").innerHTML=qs.map(({q,s})=>`<div class="qd q${q}" data-q="${q}" aria-pressed="${OQ===q}"><div class="h"><b>${QM[q][0]}</b><span>${s.length}</span></div><p>${QM[q][1]}</p>${
+    s.slice(0,2).map(p=>`<button class="lnk" data-open="${p.id}">${esc(sc(p.cap,62))}</button>`).join("")}</div>`).join("");
+  document.querySelectorAll("#oQuads .qd").forEach(b=>b.onclick=e=>{if(e.target.closest("[data-open]"))return;OQ=OQ===+b.dataset.q?0:+b.dataset.q;renderOrganic();});
+
+  /* ---- Fórmula ganadora ---- */
+  const bs=bestSel(M),bp=oPredict(M,bs);
+  document.getElementById("oFicha").innerHTML=`<div><div class="k">La próxima publicación ideal</div><h3>${selText(bs)}</h3>
+    <div class="pills">${FACT.filter(([k])=>!(k==="dur"&&bs.fmt!=="Reel")).map(([k,l])=>{const v=M.F[k].best;return v?`<span>${l}: <b>${v.name}</b> ${v.iEr>=1?"+":""}${Math.round((v.iEr-1)*100)}%</span>`:"";}).join("")}</div>
+    <button data-sim="best">Probar variaciones en el simulador</button></div>
+    <div class="res"><div><b>${pc1(bp.er)}</b><span>Engagement esperado</span></div><div><b>${short(bp.reach)}</b><span>Alcance esperado</span></div><div><b>${d1(bp.val)}</b><span>Guardados y compartidos por 1.000</span></div></div>`;
+  const mx=Math.max(...FACT.flatMap(([k])=>M.F[k].levels.map(l=>Math.abs(l.iEr-1))),0.05);
+  document.getElementById("oFactors").innerHTML=FACT.map(([k,l])=>`<div class="fac"><h4>${l}</h4>${M.F[k].levels.map(v=>{const d=v.iEr-1,w=Math.abs(d)/mx*50;
+    return`<div class="lv ${v===M.F[k].best?"best":""}"><span class="nm" title="${esc(v.name)}">${v===M.F[k].best?"★ ":""}${v.name} <small>(${v.n})</small></span>
+      <div class="dv"><i style="${d>=0?`left:50%;width:${w}%;background:#1baf7a`:`left:${50-w}%;width:${w}%;background:#e06b5e`}"></i></div>
+      <span class="pv ${v.n<3?"lo":d>=0?"up":"dn"}">${d>=0?"+":""}${Math.round(d*100)}%</span></div>`;}).join("")}</div>`).join("")+
+    `<div class="fac" style="align-self:end"><div class="tkey" style="margin:0">★ Mejor opción con al menos 3 publicaciones. Entre paréntesis, cuántas publicaciones hay. En gris, datos insuficientes.</div></div>`;
+  document.querySelector("[data-sim=best]").onclick=()=>{SIM={...bs};renderSim(M);document.getElementById("oSimCard").scrollIntoView({behavior:"smooth",block:"start"});};
+
+  /* ---- Simulador ---- */
+  if(!SIM||!FACT.every(([k])=>k==="dur"||M.F[k].levels.some(l=>l.name===SIM[k])))SIM={...bs};
+  if(!SIM.dur)SIM.dur=M.F.dur.best?.name;
+  renderSim(M);
+
+  /* ---- Creadores y pauta ---- */
   document.getElementById("oCollabCard").hidden=!C.length;
   if(C.length){const topC=[...C].sort((a,b)=>b.reach-a.reach)[0];
-    document.getElementById("oCollabStrip").innerHTML=`<div><div class="l">Alcance con creadores</div><div class="v">${short(R(C))}</div><div class="n">${tot?Math.round(R(C)/tot*100):0}% del alcance del periodo</div></div>
-      <div><div class="l">Engagement de creadores</div><div class="v">${pc1(ER(C))}</div><div class="n">vs ${pc1(erAvg)} del orgánico propio</div></div>
-      <div><div class="l">Mejor colaboración</div><div class="v">@${esc(topC.user)}</div><div class="n">Alcance de ${fmt(topC.reach)}: lo que logran ${fmt(topC.reach/typR)} reels propios típicos</div></div>`;
-    document.getElementById("oCollab").innerHTML=`<thead><tr><th>Publicación</th><th>Creador</th><th>Alcance</th><th>Visualizaciones</th><th>Engagement</th><th>Compartidos</th><th>vs reel propio</th></tr></thead><tbody>`+
-      [...C].sort((a,b)=>b.reach-a.reach).map(p=>`<tr><td><button class="lnk" data-open="${p.id}">${esc(firstLine(p.cap))}</button><span>${fdate(p.t)} · ${p.dur?p.dur+" s":p.type}</span></td>
-      <td><b style="font-weight:600">@${esc(p.user)}</b></td><td>${fmt(p.reach)}</td><td>${fmt(p.views)}</td><td>${pc1(p.er)}</td><td>${fmt(p.shares)}</td><td><span class="mult">${d1(p.reach/typR)}×</span></td></tr>`).join("")+"</tbody>";}
-
-  // Pauta
+    document.getElementById("oCollabStrip").innerHTML=`<div><div class="l">Alcance</div><div class="v">${short(R(C))}</div><div class="n">${tot?Math.round(R(C)/tot*100):0}% del total</div></div>
+      <div><div class="l">Engagement</div><div class="v">${pc1(ER(C))}</div><div class="n">vs ${pc1(ER(O))} propio</div></div>
+      <div><div class="l">Mejor</div><div class="v" style="font-size:15px">@${esc(topC.user)}</div><div class="n">= ${fmt(topC.reach/typR)} reels propios</div></div>`;
+    document.getElementById("oCollab").innerHTML=[...C].sort((a,b)=>b.reach-a.reach).slice(0,5).map(p=>`<div class="row"><div><button class="lnk" data-open="${p.id}">@${esc(p.user)}</button><span>${fdate(p.t)} · ${esc(firstLine(p.cap).slice(0,50))}</span></div>
+      <div class="num">${fmt(p.reach)}<small>alcance</small></div><div class="num">${d1(p.reach/typR)}×<small>vs reel propio</small></div></div>`).join("");}
   document.getElementById("oPaidCard").hidden=!PD.length;
-  if(PD.length){document.getElementById("oPaidStrip").innerHTML=`<div><div class="l">Alcance con pauta</div><div class="v">${short(R(PD))}</div><div class="n">${PD.length} publicaciones · ${Math.round(R(PD)/(R(own)||1)*100)}% del alcance propio</div></div>
-      <div><div class="l">Engagement con pauta</div><div class="v">${pc1(ER(PD))}</div><div class="n">vs ${pc1(erAvg)} del orgánico</div></div>
-      <div><div class="l">Seguidores que trajo</div><div class="v">${fmt(sum(PD.map(p=>p.follows)))}</div><div class="n">${d1(sum(PD.map(p=>p.follows))/(R(PD)||1)*1000)} por cada 1.000 alcanzados (orgánico: ${d1(sum(O.map(p=>p.follows))/(R(O)||1)*1000)})</div></div>`;
-    document.getElementById("oPaid").innerHTML=`<thead><tr><th>Publicación</th><th>Tema</th><th>Alcance</th><th>Visualizaciones</th><th>Engagement</th><th>Seguidores</th></tr></thead><tbody>`+
-      [...PD].sort((a,b)=>b.reach-a.reach).map(p=>`<tr><td><button class="lnk" data-open="${p.id}">${esc(firstLine(p.cap))}</button><span>${fdate(p.t)} · ${p.type}${p.dur?" "+p.dur+" s":""}</span></td>
-      <td>${p.theme}</td><td>${fmt(p.reach)}</td><td>${fmt(p.views)}</td><td><span class="pill no">${pc1(p.er)}</span></td><td>${fmt(p.follows)}</td></tr>`).join("")+"</tbody>";}
+  if(PD.length){document.getElementById("oPaidStrip").innerHTML=`<div><div class="l">Alcance</div><div class="v">${short(R(PD))}</div><div class="n">${PD.length} publicaciones</div></div>
+      <div><div class="l">Engagement</div><div class="v">${pc1(ER(PD))}</div><div class="n">vs ${pc1(ER(O))} orgánico</div></div>
+      <div><div class="l">Seguidores</div><div class="v">${fmt(sum(PD.map(p=>p.follows)))}</div><div class="n">${d1(sum(PD.map(p=>p.follows))/(R(PD)||1)*1000)} por 1.000</div></div>`;
+    document.getElementById("oPaid").innerHTML=[...PD].sort((a,b)=>b.reach-a.reach).slice(0,5).map(p=>`<div class="row"><div><button class="lnk" data-open="${p.id}">${esc(sc(p.cap,55))}</button><span>${fdate(p.t)} · ${p.theme}</span></div>
+      <div class="num">${fmt(p.reach)}<small>alcance</small></div><div class="num" style="color:var(--bad)">${pc1(p.er)}<small>engagement</small></div></div>`).join("");}
+}
 
-  // Duración
-  const B=[["Menos de 20 s",0,20],["20 a 35 s",20,35],["35 a 50 s",35,50],["50 a 65 s",50,65],["Más de 65 s",65,1e9]];
-  const reels=O.filter(p=>p.type==="Reel"&&p.dur);
-  const dr=B.map(([l,a,b])=>{const s=reels.filter(p=>p.dur>=a&&p.dur<b);return{l,n:s.length,er:s.length?mean(s.map(p=>p.er)):null,val:s.length?mean(s.map(p=>p.val)):null};});
-  const bestB=dr.filter(r=>r.n>=2).sort((a,b)=>b.er-a.er)[0];
-  draw("chODur",{type:"bar",data:{labels:dr.map(r=>[r.l,r.n+" reels"]),datasets:[{data:dr.map(r=>r.er!=null?+(r.er*100).toFixed(2):null),backgroundColor:dr.map(r=>r===bestB?"#fcb614":"#393a70"),borderRadius:6,maxBarThickness:52}]},
-    plugins:[{id:"v",afterDatasetsDraw(c){const x=c.ctx;x.save();x.font="700 11.5px Inter,sans-serif";x.fillStyle="#1c1d3a";x.textAlign="center";c.getDatasetMeta(0).data.forEach((b,i)=>{if(dr[i].er!=null)x.fillText(pc1(dr[i].er),b.x,b.y-8);});x.restore();}}],
-    options:{responsive:true,maintainAspectRatio:false,layout:{padding:{top:20}},plugins:{legend:{display:false},tooltip:{...TT,displayColors:false,callbacks:{title:c=>dr[c[0].dataIndex].l,label:c=>{const r=dr[c.dataIndex];return[`Engagement: ${pc1(r.er)}`,`Guardados y compartidos por 1.000: ${d1(r.val)}`,`${r.n} reels`];}}}},
-      scales:{x:{grid:{display:false},border:{display:false},ticks:{font:{size:11}}},y:{beginAtZero:true,grid:{color:"#edeef4"},border:{display:false},ticks:{callback:v=>v+"%",maxTicksLimit:5}}}}});
-
-  // Día y franja
-  const FR=[["Mañana",0,12],["Mediodía",12,15],["Tarde",15,18],["Noche",18,24]];const DO=[1,2,3,4,5,6,0];
-  const cell=(d,[,a,b])=>{const s=O.filter(p=>p.t.getDay()===d&&p.t.getHours()>=a&&p.t.getHours()<b);return{n:s.length,er:s.length?mean(s.map(p=>p.er)):null};};
-  const H=DO.map(d=>FR.map(f=>cell(d,f)));const vals=H.flat().filter(c=>c.n).map(c=>c.er);const lo=Math.min(...vals),hi=Math.max(...vals);
-  const bestC=H.flat().filter(c=>c.n>=2).sort((a,b)=>b.er-a.er)[0];
-  document.getElementById("oHeat").innerHTML=`<table class="heat"><thead><tr><th class="d"></th>${FR.map(f=>`<th>${f[0]}</th>`).join("")}</tr></thead><tbody>`+
-    DO.map((d,i)=>`<tr><th class="d">${DIAS[d].slice(0,3)}</th>${H[i].map(c=>{if(!c.n)return'<td class="e">·</td>';const a=hi>lo?(c.er-lo)/(hi-lo):1;
-      return`<td class="${c===bestC?"best":""}" style="background:rgba(57,58,112,${(0.1+a*0.85).toFixed(2)});color:${a>0.45?"#fff":"var(--navy)"}">${pc1(c.er)}<small>${c.n} pub.</small></td>`;}).join("")}</tr>`).join("")+
-    `</tbody></table><div class="tkey"><span>Mañana: antes de 12 m · Mediodía: 12 a 3 p. m. · Tarde: 3 a 6 p. m. · Noche: después de 6 p. m.</span></div>`;
-
-  // Hallazgos
-  const good=[],bad=[],tip=[];
-  const tB=th.filter(t=>t.s.length>=2)[0],tW=th.filter(t=>t.s.length>=2).slice(-1)[0];
-  if(tB&&tW&&tB!==tW){good.push(`El contenido de <b>${tB.n}</b> es el que más conecta: ${pc1(tB.er)} de engagement, ${d1(tB.er/tW.er)} veces el de <b>${tW.n}</b> (${pc1(tW.er)}).`);
-    if(tW.s.length>=3)bad.push(`<b>${tW.n}</b> tiene el engagement más bajo (${pc1(tW.er)}) con ${tW.s.length} publicaciones. Contarlo con personas reales (clientes, equipo, casos) suele funcionar mejor que la pieza informativa.`);}
-  if(sorted[0])good.push(`La publicación para replicar es <b>"${esc(firstLine(sorted[0].cap).slice(0,70))}"</b>: ${pc1(sorted[0].er)} de engagement y ${d1(sorted[0].val)} guardados y compartidos por 1.000.`);
-  if(C.length&&tot){const topC=[...C].sort((a,b)=>b.reach-a.reach)[0];good.push(`Los creadores trajeron el <b>${Math.round(R(C)/tot*100)}%</b> del alcance del periodo. Solo @${esc(topC.user)} llegó a ${fmt(topC.reach)} personas, lo mismo que ${fmt(topC.reach/typR)} reels propios típicos.`);}
-  if(PD.length)bad.push(`Las ${PD.length} publicaciones con pauta sumaron <b>${short(R(PD))}</b> de alcance, pero con ${pc1(ER(PD))} de engagement frente a ${pc1(erAvg)} del orgánico: la pauta compra alcance pero casi nadie interactúa${sum(PD.map(p=>p.follows))/(R(PD)||1)>sum(O.map(p=>p.follows))/(R(O)||1)?" (aunque sí trae seguidores)":""}. Conviene revisar el objetivo y la segmentación.`);
-  const longB=dr[4];if(bestB&&longB.n>=2&&longB!==bestB&&longB.er<bestB.er*0.8)bad.push(`Los reels de más de 65 segundos rinden menos (${pc1(longB.er)}) que los de ${bestB.l.toLowerCase()} (${pc1(bestB.er)}).`);
-  if(bestB)tip.push(`La duración que mejor funciona es <b>${bestB.l.toLowerCase()}</b> (${pc1(bestB.er)} de engagement en ${bestB.n} reels).`);
-  const FA=FR.map(([l,a,b])=>{const s=O.filter(p=>p.t.getHours()>=a&&p.t.getHours()<b);return{l,n:s.length,er:s.length?mean(s.map(p=>p.er)):null};}).filter(f=>f.n>=3);
-  const fBest=[...FA].sort((a,b)=>b.er-a.er)[0],fMost=[...FA].sort((a,b)=>b.n-a.n)[0];
-  if(fBest&&fMost&&fBest!==fMost&&fBest.er>fMost.er*1.1)tip.push(`Casi todo se publica en la <b>${fMost.l.toLowerCase()}</b> (${fMost.n} publicaciones, ${pc1(fMost.er)}), pero lo publicado en la <b>${fBest.l.toLowerCase()}</b> rinde más (${pc1(fBest.er)} en ${fBest.n}). Vale la pena probar más publicaciones en esa franja.`);
-  else if(fBest)tip.push(`La franja con mejor engagement es la <b>${fBest.l.toLowerCase()}</b> (${pc1(fBest.er)} en ${fBest.n} publicaciones).`);
-  const sv=[...O].sort((a,b)=>b.val-a.val)[0];if(sv&&sv!==sorted[0])tip.push(`Lo que más se guarda y comparte: <b>"${esc(firstLine(sv.cap).slice(0,70))}"</b> (${d1(sv.val)} por 1.000). Ese es el tipo de pieza que Instagram muestra a personas nuevas.`);
-  const col=(t,c,cls,items)=>`<div class="fcol"><h3 style="color:${c}"><i style="background:${c}"></i>${t}</h3>${items.length?items.map(i=>`<div class="f ${cls}">${i}</div>`).join(""):`<div class="f-empty">Sin novedades.</div>`}</div>`;
-  document.getElementById("oFind").innerHTML=col("Lo que funciona","var(--good)","f-good",good)+col("Requiere atención","var(--bad)","f-bad",bad)+col("Para la próxima parrilla","#c98a00","f-warn",tip);
+function renderSim(M){
+  const box=document.getElementById("oSimIn");
+  box.innerHTML=FACT.map(([k,l])=>`<div><label>${l}</label><div class="seg">${M.F[k].levels.map(v=>`<button data-k="${k}" data-v="${esc(v.name)}" aria-pressed="${SIM[k]===v.name}" ${k==="dur"&&SIM.fmt!=="Reel"?"disabled":""}>${v.name}</button>`).join("")}</div></div>`).join("");
+  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{SIM[b.dataset.k]=b.dataset.v;renderSim(M);});
+  const r=oPredict(M,SIM),b=M.base;const ers=M.O.map(p=>p.er);const rank=ers.filter(x=>x<=r.er).length/ers.length;
+  const lo=pctl(ers,.05),hi=pctl(ers,.95);const pos=Math.max(2,Math.min(98,(r.er-lo)/(hi-lo)*100));
+  const vs=(v,base)=>{const d=v/base-1;return`<span class="chip ${Math.abs(d)<0.03?"flat":d>0?"up":"down"}">${d>=0?"+":""}${Math.round(d*100)}% vs promedio</span>`;};
+  const sim=M.O.map(p=>({p,s:FACT.reduce((a,[k,,get])=>a+(k==="dur"&&SIM.fmt!=="Reel"?0:get(p)===SIM[k]?1:0),0)})).sort((a,b)=>b.s-a.s||b.p.er-a.p.er).slice(0,3);
+  const cc=r.conf==="Alta"?"ok":r.conf==="Media"?"chip flat":"no";
+  document.getElementById("oSimOut").innerHTML=`<div class="sres">
+    <div><div class="l">Engagement esperado</div><div class="v">${pc1(r.er)}</div><div class="n">${vs(r.er,b.er)}</div></div>
+    <div><div class="l">Alcance esperado</div><div class="v">${short(r.reach)}</div><div class="n">${vs(r.reach,b.reach)}</div></div>
+    <div><div class="l">Guardados y compart. /1.000</div><div class="v">${d1(r.val)}</div><div class="n">${vs(r.val,b.val)}</div></div></div>
+    <div class="gauge"><i style="left:${pos}%"></i></div><div class="gauge-l"><span>Bajo</span><span>Promedio de la cuenta</span><span>Alto</span></div>
+    <div class="verdict">${rank>=.75?"🟢 <b>Muy buena apuesta:</b>":rank>=.5?"🟡 <b>Por encima del promedio:</b>":rank>=.25?"🟠 <b>Por debajo del promedio:</b>":"🔴 <b>Apuesta débil:</b>"} quedaría por encima del ${Math.round(rank*100)}% de las publicaciones de la cuenta.
+    Confianza <span class="conf ${cc}">${r.conf}</span>${r.conf!=="Alta"?` <span style="color:var(--muted);font-size:12px">(hay pocas publicaciones con alguna de estas características)</span>`:""}</div>
+    <div class="sim-sim"><h4>Publicaciones parecidas que ya hiciste</h4>${sim.map(({p,s})=>`<button class="lnk" data-open="${p.id}">${esc(sc(p.cap,62))} <small>· ${pc1(p.er)} · coincide en ${s} de ${SIM.fmt==="Reel"?5:4}</small></button>`).join("")}</div>`;
 }
 
 let VIEW="redes";
